@@ -2,7 +2,7 @@
 
 Follow one person across several cameras and keep the same ID.
 
-**[Open the demo](https://ammaran620-de.github.io/Handover/)**
+**[Open Handover](https://ammaran620-de.github.io/Handover/)** · [One-page manual](https://ammaran620-de.github.io/Handover/manual.pdf)
 
 Handover finds people in each camera, places them on a shared floor map, and joins the views that show the same person. When it isn't sure who someone is, it says so instead of guessing.
 
@@ -36,7 +36,7 @@ The warehouse IDs already use appearance, and their settings were adjusted on th
 - `notebooks/`: the Kaggle notebooks, in the order they run.
 - `tracking/second_look.py` and `second_look_apply.py`: give a number to partly hidden people, using where the floor map expects them. They need the original clips, which are not in this repo. In the hall this took boxes with a number from 92.2% to 98.3%. Edge slivers, such as one shoe, are no longer counted, and doubtful cases found by eye were set back to unsure.
 - `tracking/match_strength.py` and `match_strength_apply.py`: give every numbered box a match strength. A second appearance model, which the tracker doesn't use, compares the box with that person's other sightings and with everyone else's. The cut-off for strong was chosen on the 4-camera clip. In the hall, 84.3% of boxes are strong, 11.7% medium and 3.9% weak, and boxes given the most similar wrong person's number on purpose came out strong 0.06% of the time. The comparison uses our own IDs, checked by eye, so it is a consistency check and not an accuracy score. Needs the original clips and the model file.
-- `docs/`: the demo app. It follows a person and switches to the camera that sees them best, sets off zone alerts, and shows analytics and accuracy.
+- `docs/`: the app. Overview, follow a person across cameras, camera wall, people list, zones with alert rules, reports, settings and help. It plays recorded sample sites.
 
 ## Recompute the score
 
