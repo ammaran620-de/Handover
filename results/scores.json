@@ -1,0 +1,74 @@
+{
+  "wildtrack_test_frames_360_399": {
+    "final_after_clip": {
+      "IDF1": 95.4,
+      "MOTA": 90.8,
+      "HOTA": 89.4,
+      "FP": 67,
+      "FN": 19,
+      "IDSW": 2,
+      "GT": 952
+    },
+    "live_ids": {
+      "IDF1": 94.4,
+      "MOTA": 88.7,
+      "HOTA": 88.4,
+      "FP": 84,
+      "FN": 22,
+      "IDSW": 2,
+      "GT": 952
+    }
+  },
+  "appearance_only_after_20s": {
+    "wildtrack_frames_0_359_human_labels": {
+      "right": 3052,
+      "tries": 3810,
+      "percent": 80.1,
+      "average_choices": 15.1,
+      "guessing": 8.5
+    },
+    "warehouse_027_own_ids": {
+      "right": 336,
+      "tries": 343,
+      "percent": 98.0,
+      "average_choices": 5.0,
+      "guessing": 22.6
+    },
+    "warehouse_026_own_ids": {
+      "right": 51,
+      "tries": 51,
+      "percent": 100.0,
+      "average_choices": 2.5,
+      "guessing": 41.5
+    }
+  },
+  "whole_clip_grouping_by_appearance_only": {
+    "warehouse_027": {
+      "IDF1_vs_own_ids": 94.4,
+      "people": 7,
+      "ids": 11,
+      "camera_pairs_kept": "63 of 67",
+      "before": {
+        "IDF1_vs_own_ids": 77.7,
+        "ids": 11,
+        "camera_pairs_kept": "52 of 67"
+      }
+    },
+    "warehouse_026_used_to_set_threshold": {
+      "IDF1_vs_own_ids": 97.5,
+      "people": 4
+    }
+  },
+  "boxes_with_a_number": {
+    "warehouse_027": {
+      "percent": 98.3,
+      "before": 92.2,
+      "edge_slivers_removed": 341
+    },
+    "warehouse_026": {
+      "percent": 97.4,
+      "before": 89.1,
+      "edge_slivers_removed": 244
+    }
+  }
+}
